@@ -1,9 +1,9 @@
 import { config, podcast } from '../config.js'
 export const About = () => (<section id="hakkimizda" className="wrap split">
-  <div className="photo">{config.kurucuFoto ? <img src={config.kurucuFoto} alt="YUMAY CO. kurucusu" loading="lazy" width="600" height="750" /> : <span>Kurucu fotoğrafı yakında</span>}</div>
+  <div className="photo">{config.kurucuFoto ? <img src={config.kurucuFoto} alt="YUMAY CO. kurucusu Dilek Çakır Durak" loading="lazy" width="600" height="750" /> : <span>Kurucu fotoğrafı yakında</span>}</div>
   <div><h2>Teknolojiyi anlamak, insanı anlamakla başlar.</h2>
     <p>YUMAY CO., fikirleri ve ihtiyaçları işlevsel dijital çözümlere dönüştürmek amacıyla kuruldu.</p>
-    <p>Ege Üniversitesi İletişim Fakültesi mezunu olan kurucusu; gazetecilik, web editörlüğü ve sosyal medya alanlarında edindiği deneyimi dijital üretimle bir araya getiriyor.</p>
+    <p>Ege Üniversitesi İletişim Fakültesi mezunu olan kurucumuz <strong>Dilek Çakır Durak</strong>; gazetecilik, web editörlüğü ve sosyal medya alanlarında edindiği deneyimi dijital üretimle bir araya getiriyor.</p>
     <p>Bir projeye yalnızca teknik açıdan değil, iletişim ve kullanıcı deneyimi açısından da yaklaşıyoruz. Çünkü bize göre iyi bir dijital ürün, önce doğru ihtiyacı anlamakla başlar.</p>
     <p>Her fikrin kendine özgü olduğuna inanıyor, her projeye bu anlayışla yaklaşıyoruz.</p></div></section>)
 export const Podcast = () => (<section id="podcast" className="band dark"><div className="wrap"><h2>Biraz ilham, biraz cesaret.</h2>

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { config } from '../config.js'
-const links = [['hizmetler','Hizmetler'],['surec','Süreç'],['paketler','Paketler'],['hakkimizda','Hakkımızda'],['podcast','Podcast'],['sss','SSS']]
+const links = [['hizmetler','Hizmetler'],['ornekler','Örnekler'],['surec','Süreç'],['paketler','Paketler'],['hakkimizda','Hakkımızda'],['podcast','Podcast'],['sss','SSS']]
 export const Logo = () => <a href="#top" className="logo">YUMAY CO.<small>DIGITAL CREATIVE STUDIO</small></a>
 export function Header() {
   const [open, setOpen] = useState(false)

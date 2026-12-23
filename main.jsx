@@ -4,6 +4,7 @@ import { Header, Footer } from './components/Layout.jsx'
 import Hero from './components/Hero.jsx'
 import { Services, Process, Pricing } from './components/Offer.jsx'
 import { About, Podcast, Faq } from './components/Story.jsx'
+import Examples from './components/Examples.jsx'
 import Contact from './components/Contact.jsx'
 import './styles.css'
 function App() {
@@ -11,7 +12,7 @@ function App() {
   return (<>
     <a className="skip" href="#icerik">İçeriğe geç</a>
     <Header />
-    <main id="icerik"><Hero /><Services /><Process /><Pricing onSelect={setButce} /><About /><Podcast /><Faq />
+    <main id="icerik"><Hero /><Services /><Examples /><Process /><Pricing onSelect={setButce} /><About /><Podcast /><Faq />
       <Contact butce={butce} setButce={setButce} /></main>
     <Footer />
   </>)

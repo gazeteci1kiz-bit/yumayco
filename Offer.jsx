@@ -1,6 +1,6 @@
 import { useState } from 'react'
 const hizmetler = [
-  ['Kişisel Dijital Uygulamalar', 'Öğrenciler, bireysel kullanıcılar ve kişisel projeler için takip, planlama, bütçe, alışkanlık ve organizasyon uygulamaları.', 'Örnek: ders planlayıcı, harcama takibi, alışkanlık günlüğü.', 'M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c1-5 15-5 16 0'],
+  ['Kişisel Dijital Uygulamalar', 'Öğrenciler, bireysel kullanıcılar ve kişisel projeler için takip, planlama, bütçe, alışkanlık ve organizasyon uygulamaları.', 'Örnek: ALES ve YDS çalışma takibi, alışkanlık takibi, ders planlayıcı, harcama takibi.', 'M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c1-5 15-5 16 0'],
   ['İşletmelere Özel Uygulamalar', 'Küçük işletmeler, serbest çalışanlar ve girişimciler için müşteri, sipariş, randevu ve iş takip sistemleri.', 'Örnek: randevu defteri, sipariş panosu, müşteri listesi.', 'M4 9h16v11H4zM9 9V5h6v4M4 14h16'],
   ['Özel Dijital Projeler', 'Standart çözümlerin yeterli olmadığı durumlarda, ihtiyaca göre sıfırdan tasarlanan web uygulamaları ve dijital araçlar.', 'Kapsamı ilk görüşmede birlikte çıkarır, ayrıca tekliflendiririz.', 'M12 3v18M3 12h18M6 6l12 12M18 6L6 18'],
 ]
